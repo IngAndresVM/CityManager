@@ -1,6 +1,5 @@
-package com.avmstudio.citymanager.ui.theme
+package com.avmstudio.citymanager.presentation.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
