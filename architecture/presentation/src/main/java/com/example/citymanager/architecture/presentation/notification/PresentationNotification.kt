@@ -1,0 +1,3 @@
+package com.example.citymanager.architecture.presentation.notification
+
+interface PresentationNotification
