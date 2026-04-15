@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "362109772295",
+    "project_id": "citymngr-4bf98",
+    "storage_bucket": "citymngr-4bf98.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:362109772295:android:6326ee7cbb6ff2dc4f00a2",
+        "android_client_info": {
+          "package_name": "com.avmstudio.citymanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxVfEaYIIQ7dzjDyfwxnhOf9M4m7L8Jis"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
